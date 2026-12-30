@@ -47,7 +47,7 @@
     <ItemGroup>
         <PackageReference Include="Soenneker.QuiverQuantitative.HttpClients" Version="11.0.6" />
         <PackageReference Include="Soenneker.QuiverQuantitative.OpenApiClient" Version="11.0.2" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.934" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.935" />
     </ItemGroup>
     <ItemGroup><InternalsVisibleTo Include="Soenneker.QuiverQuantitative.OpenApiClientUtil.Tests" /></ItemGroup>
 </Project>
